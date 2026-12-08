@@ -1,0 +1,171 @@
+DEVELOPMENT QUERIES
+
+BASELINE BM25
+
+Query: I need help finding an internship
+Results: ['Library Research Consultations', 'Illinois Leadership Center', 'Illinois Promise', 'Laptop Loaner Program', 'The Career Center']
+
+Query: I can't afford groceries
+Results: ['Orange Room Food Pantry', 'Laptop Loaner Program', 'Food Resources for Illini Students']
+
+Query: I'm struggling with calculus
+Results: ['Center for Academic Resources in Engineering', 'University Bursar', 'The Career Center', 'Library Research Consultations', 'Illinois Promise']
+
+Query: My laptop broke
+Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+
+Query: I need help paying tuition
+Results: ['Office of Student Financial Aid', 'Illinois Leadership Center', 'Illinois Commitment', 'Illinois Promise', 'Laptop Loaner Program']
+
+Query: I'm feeling overwhelmed and stressed
+Results: ['Counseling Center', 'Disability Resources and Educational Services', 'CareerSpring', 'Jeffries Center', 'University Bursar']
+
+Evaluation Results
+Precision@3: 0.4444
+MRR@5: 0.8667
+MAP@5: 0.5933
+
+BM25 WITH STOP WORD REMOVAL
+
+Query: I need help finding an internship
+Results: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+
+Query: I can't afford groceries
+Results: ['Orange Room Food Pantry', 'Laptop Loaner Program', 'Food Resources for Illini Students']
+
+Query: I'm struggling with calculus
+Results: ['Center for Academic Resources in Engineering']
+
+Query: My laptop broke
+Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+
+Query: I need help paying tuition
+Results: ['Office of Student Financial Aid', 'Illinois Commitment', 'University Bursar']
+
+Query: I'm feeling overwhelmed and stressed
+Results: ['Counseling Center']
+
+Evaluation Results
+Precision@3: 0.6667
+MRR@5: 1.0000
+MAP@5: 0.7731
+
+BM25 WITH QUERY EXPANSION
+
+Query: I need help finding an internship
+Results: ['Engineering Career Services', 'The Career Center', 'CareerSpring', 'FOCUS Scholars']
+
+Query: I can't afford groceries
+Results: ['Orange Room Food Pantry', 'Food Resources for Illini Students', 'Laptop Loaner Program', 'Basic Needs Coordination']
+
+Query: I'm struggling with calculus
+Results: ['Center for Academic Resources in Engineering', 'Tutoring at Illinois', 'Jeffries Center', 'Chemistry Learning Center']
+
+Query: My laptop broke
+Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+
+Query: I need help paying tuition
+Results: ['Office of Student Financial Aid', 'Illinois Commitment', 'University Bursar', 'Illinois Promise', 'Illinois Abroad']
+
+Query: I'm feeling overwhelmed and stressed
+Results: ['Counseling Center']
+
+Evaluation Results
+Precision@3: 0.7778
+MRR@5: 1.0000
+MAP@5: 0.9861
+
+INDEPENDENT TEST QUERIES
+
+BASELINE BM25
+
+Query: Where can I get free meals on campus?
+Results: ['Food Resources for Illini Students', 'Illinois Commitment', 'Illinois Abroad', 'Orange Room Food Pantry', 'Office of Student Financial Aid']
+
+Query: I cannot pay my university bill
+Results: ['Laptop Loaner Program', 'University Bursar', 'McKinley Health Center', 'Student Legal Services', 'Counseling Center']
+
+Query: Where can I get feedback on my paper?
+Results: ['Writers Workshop', 'Library Research Consultations', 'Illinois Abroad', 'Office of Student Financial Aid']
+
+Query: I want to get involved in undergraduate research
+Results: ['Office of Undergraduate Research', 'Library Research Consultations', 'First Generation Student Initiatives', 'Media Commons Loanable Technology', 'Laptop Loaner Program']
+
+Query: I need help understanding my rental agreement
+Results: ['Illinois Leadership Center', 'Illinois Promise', 'Laptop Loaner Program']
+
+Query: Where can I borrow a computer?
+Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+
+Query: I want to study in another country
+Results: ['Illinois Abroad', 'First Generation Student Initiatives', 'Media Commons Loanable Technology', 'Laptop Loaner Program', 'Chemistry Learning Center']
+
+Query: How can I prepare for a job interview?
+Results: ['Laptop Loaner Program', 'Engineering Career Services', 'The Career Center', 'Center for Academic Resources in Engineering', 'Office of Student Financial Aid']
+
+Evaluation Results
+Precision@3: 0.3750
+MRR@5: 0.7500
+MAP@5: 0.6424
+
+BM25 WITH STOP WORD REMOVAL
+
+Query: Where can I get free meals on campus?
+Results: ['Food Resources for Illini Students', 'Illinois Commitment', 'Orange Room Food Pantry', 'Tutoring at Illinois', 'Off Campus Community Living']
+
+Query: I cannot pay my university bill
+Results: ['Laptop Loaner Program', 'University Bursar', 'McKinley Health Center', 'Student Legal Services', 'Counseling Center']
+
+Query: Where can I get feedback on my paper?
+Results: ['Library Research Consultations', 'Writers Workshop']
+
+Query: I want to get involved in undergraduate research
+Results: ['Office of Undergraduate Research', 'Library Research Consultations']
+
+Query: I need help understanding my rental agreement
+Results: []
+
+Query: Where can I borrow a computer?
+Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+
+Query: I want to study in another country
+Results: ['Illinois Abroad']
+
+Query: How can I prepare for a job interview?
+Results: ['The Career Center', 'Engineering Career Services']
+
+Evaluation Results
+Precision@3: 0.4167
+MRR@5: 0.7500
+MAP@5: 0.6215
+
+BM25 WITH QUERY EXPANSION
+
+Query: Where can I get free meals on campus?
+Results: ['Food Resources for Illini Students', 'Illinois Commitment', 'Orange Room Food Pantry', 'Tutoring at Illinois', 'Off Campus Community Living']
+
+Query: I cannot pay my university bill
+Results: ['Laptop Loaner Program', 'University Bursar', 'McKinley Health Center', 'Student Legal Services', 'Counseling Center']
+
+Query: Where can I get feedback on my paper?
+Results: ['Library Research Consultations', 'Writers Workshop']
+
+Query: I want to get involved in undergraduate research
+Results: ['Office of Undergraduate Research', 'Library Research Consultations']
+
+Query: I need help understanding my rental agreement
+Results: []
+
+Query: Where can I borrow a computer?
+Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+
+Query: I want to study in another country
+Results: ['Illinois Abroad']
+
+Query: How can I prepare for a job interview?
+Results: ['The Career Center', 'Engineering Career Services']
+
+Evaluation Results
+Precision@3: 0.4167
+MRR@5: 0.7500
+MAP@5: 0.6215
