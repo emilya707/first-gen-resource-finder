@@ -274,7 +274,7 @@ else:
         "Can I study at Grainger if I'm not an engineering student?",
         "Can I rent an iOLab?",
         "Do I have to pay to use campus buses?",
-        "How do I join a sorority or fraternity?",
+        "Where can I get free professional headshots?",
         "What should I bring on move-in day?",
         "How do I find my community on campus?",
         "I need help paying for college"
