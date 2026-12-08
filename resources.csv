@@ -1,12 +1,12 @@
 title,category,description,keywords,url
-First Generation Student Initiatives,First Generation,Support and community for students who are the first in their families to attend college,first gen parents belonging community college navigation,https://firstgen.illinois.edu/
-Jeffries Center,Academic,Academic support through tutoring advising and mentoring,grades studying academic success mentor,https://jeffriescenter.illinois.edu/
+First Generation Student Initiatives,First Generation,Support and community for students who are the first in their families to attend college,first gen parents belonging community college navigation impostor imposter syndrome isolation mentorship first generation,https://firstgen.illinois.edu/
+Jeffries Center,Academic,Academic support through tutoring advising and mentoring,grades studying academic success mentor failing failed probation struggling GPA academic difficulties,https://jeffriescenter.illinois.edu/
 Office of Student Financial Aid,Financial,Guidance on paying for college and applying for financial assistance,FAFSA tuition grants loans scholarships pell,https://osfa.illinois.edu/
 Illinois Commitment,Financial,Tuition and fee assistance for eligible Illinois students,free tuition low income affordability financial aid,https://www.osfa.illinois.edu/illinois-commitment/
 Illinois Promise,Financial,Financial and academic support for eligible students with significant financial need,low income scholarship college expenses poverty,https://ipromise.illinois.edu/
 Emergency Dean Fund,Financial,Financial assistance for students experiencing unexpected hardships,emergency bills rent unexpected expenses crisis,https://www.odos.illinois.edu/emergency-dean-fund
 University Bursar,Financial,Assistance with university bills and student account payments,tuition payment balance refund account,https://paymybill.uillinois.edu/
-The Career Center,Career,Professional development and assistance with employment preparation,internship jobs resume interview cover letter,https://careercenter.illinois.edu/
+The Career Center,Career,Professional development and assistance with employment preparation,internship jobs resume interview cover letter career exploration undecided major career interests professional development,https://careercenter.illinois.edu/
 FOCUS Scholars,Career,Career development opportunities designed for first generation students,first gen scholarship mentorship professional networking,https://careercenter.illinois.edu/focus-program
 CareerSpring,Career,Online career guidance and professional connections for eligible first generation and low income students,mentor internship employment career advice networking,https://careerspring.org/
 Engineering Career Services,Career,Career preparation and employment support for engineering students,engineering internship career fair resume interview,https://ecs.grainger.illinois.edu/
@@ -14,12 +14,12 @@ Food Resources for Illini Students,Basic Needs,Directory of campus and community
 Orange Room Food Pantry,Basic Needs,Library food pantry providing groceries and essential support,free groceries hungry food pantry,https://www.library.illinois.edu/tlas/basic-needs/
 Basic Needs Coordination,Basic Needs,Support accessing essential resources for daily living,housing rent transportation childcare food SNAP,https://odos.illinois.edu/community-of-care/basic-needs
 Off Campus Community Living,Housing,Guidance for students living in privately owned housing,apartment lease landlord roommate housing rent,https://occl.illinois.edu/
-Tutoring at Illinois,Academic,Directory of tutoring services across campus,homework exams studying grades classes tutor,https://tutoring.illinois.edu/
-Center for Academic Resources in Engineering,Academic,Tutoring and academic assistance for engineering courses,CARE calculus physics math engineering homework,https://care.grainger.illinois.edu/tutoring
+Tutoring at Illinois,Academic,Directory of tutoring services across campus,homework exams studying grades classes tutor tutoring algebra calculus statistics math failing academic support,https://tutoring.illinois.edu/
+Center for Academic Resources in Engineering,Academic,Tutoring and academic assistance for engineering courses,CARE calculus physics math engineering homework linear algebra differential equations programming computer science tutoring,https://care.grainger.illinois.edu/tutoring
 Writers Workshop,Academic,Writing assistance for academic assignments and professional applications,essay paper writing personal statement cover letter,https://writersworkshop.illinois.edu/
 Chemistry Learning Center,Academic,Academic support for students enrolled in general chemistry,chemistry homework science exam tutoring,https://chemistry.illinois.edu/clc
 Library Research Consultations,Academic,Individual assistance with finding and evaluating research materials,research paper sources citations library assignment,https://tutoring.illinois.edu/library-research-consultations/
-Counseling Center,Mental Health,Counseling and mental health support for university students,anxiety depression stress therapy overwhelmed loneliness,https://counselingcenter.illinois.edu/
+Counseling Center,Mental Health,Counseling and mental health support for university students,anxiety depression stress therapy overwhelmed loneliness impostor imposter syndrome burnout homesick mental health,https://counselingcenter.illinois.edu/
 McKinley Health Center,Health,Healthcare services for university students,sick doctor medication illness medical appointment,https://mckinley.illinois.edu/
 Disability Resources and Educational Services,Accessibility,Academic accommodations and accessibility support for eligible students,disability accommodations ADHD extended time accessibility,https://dres.illinois.edu/
 Media Commons Loanable Technology,Technology,Access to equipment for academic and creative projects,laptop camera microphone charger technology borrow,https://www.library.illinois.edu/sc/loanable-technology/
@@ -28,3 +28,6 @@ Student Legal Services,Legal,Legal guidance for eligible university students,law
 Office of Undergraduate Research,Academic,Resources for students interested in undergraduate research opportunities,research professor lab faculty projects,https://undergradresearch.illinois.edu/
 Illinois Abroad,Study Abroad,Guidance on international education and study abroad opportunities,travel international exchange study abroad scholarships,https://studyabroad.illinois.edu/
 Illinois Leadership Center,Leadership,Programs that help students develop leadership and teamwork skills,leadership communication teamwork professional development,https://leadership.illinois.edu/
+Division of Exploratory Studies,Academic,Academic advising for students exploring majors and deciding on a degree program,undecided undeclared major exploration choose pick declare academic interests advising career goals,https://explore.illinois.edu/how-to-declare/
+Grainger Engineering Changing Majors,Academic,Information about engineering major changes and transfer eligibility requirements,engineering transfer ICT IDT switch major Grainger application requirements undeclared advising,https://advising.grainger.illinois.edu/degree-programs/changing-majors
+Intercollegiate Transfer and Major Declaration,Academic,University guidance on changing majors and transferring between academic colleges,transfer ICT change switch major declare minor degree requirements academic advising,https://advising.illinois.edu/home/student-advising-resources/plan-your-degree/curricular-change-major-declaration/
