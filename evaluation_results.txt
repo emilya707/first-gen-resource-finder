@@ -1,171 +1,696 @@
+Dataset size: 102 resources
+
+======================================================================
 DEVELOPMENT QUERIES
+Number of queries: 6
+======================================================================
 
 BASELINE BM25
 
 Query: I need help finding an internship
-Results: ['Library Research Consultations', 'Illinois Leadership Center', 'Illinois Promise', 'Laptop Loaner Program', 'The Career Center']
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Course Affordability Resources', 'i-card Programs', 'Illinois Leadership Center', 'Illinois Promise', 'Laptop Loaner Program']
 
 Query: I can't afford groceries
-Results: ['Orange Room Food Pantry', 'Laptop Loaner Program', 'Food Resources for Illini Students']
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['i-card Programs', 'Orange Room Food Pantry', 'Laptop Loaner Program', 'Quad Day', 'Illinois Abroad']
 
 Query: I'm struggling with calculus
-Results: ['Center for Academic Resources in Engineering', 'University Bursar', 'The Career Center', 'Library Research Consultations', 'Illinois Promise']
+Expected: ['Center for Academic Resources in Engineering', 'Tutoring at Illinois', 'Jeffries Center']
+Retrieved: ['i-card Programs', 'Jeffries Center', 'Tutoring at Illinois', 'Center for Academic Resources in Engineering', 'Library Research Consultations']
 
 Query: My laptop broke
-Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Office of Student Financial Aid']
 
 Query: I need help paying tuition
-Results: ['Office of Student Financial Aid', 'Illinois Leadership Center', 'Illinois Commitment', 'Illinois Promise', 'Laptop Loaner Program']
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise', 'University Bursar']
+Retrieved: ['Office of Student Financial Aid', 'i-card Programs', 'Illinois Commitment', 'Illinois Leadership Center', 'Illinois Promise']
 
 Query: I'm feeling overwhelmed and stressed
-Results: ['Counseling Center', 'Disability Resources and Educational Services', 'CareerSpring', 'Jeffries Center', 'University Bursar']
+Expected: ['Counseling Center']
+Retrieved: ['i-card Programs', 'Counseling Center', 'University Library Visitor and Technology Guide', 'Gender and Sexuality Resource Center', 'Disability Resources and Educational Services']
 
 Evaluation Results
-Precision@3: 0.4444
-MRR@5: 0.8667
-MAP@5: 0.5933
+P@3: 0.4444
+MRR@5: 0.5833
+MAP@5: 0.4787
+Hit@1: 0.3333
+No Results: 0.0000
 
-BM25 WITH STOP WORD REMOVAL
+BM25 + STOPWORDS
 
 Query: I need help finding an internship
-Results: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Engineering Career Services', 'CareerSpring', 'The Career Center']
 
 Query: I can't afford groceries
-Results: ['Orange Room Food Pantry', 'Laptop Loaner Program', 'Food Resources for Illini Students']
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Orange Room Food Pantry', 'Laptop Loaner Program', 'Illinois Abroad', 'Food Resources for Illini Students', 'Champaign Urbana MTD']
 
 Query: I'm struggling with calculus
-Results: ['Center for Academic Resources in Engineering']
+Expected: ['Center for Academic Resources in Engineering', 'Tutoring at Illinois', 'Jeffries Center']
+Retrieved: ['Jeffries Center', 'Tutoring at Illinois', 'Center for Academic Resources in Engineering']
 
 Query: My laptop broke
-Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Office of Student Financial Aid']
 
 Query: I need help paying tuition
-Results: ['Office of Student Financial Aid', 'Illinois Commitment', 'University Bursar']
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise', 'University Bursar']
+Retrieved: ['Office of Student Financial Aid', 'Illinois Commitment', 'University Bursar']
 
 Query: I'm feeling overwhelmed and stressed
-Results: ['Counseling Center']
+Expected: ['Counseling Center']
+Retrieved: ['Counseling Center']
 
 Evaluation Results
-Precision@3: 0.6667
+P@3: 0.7222
 MRR@5: 1.0000
-MAP@5: 0.7731
+MAP@5: 0.8750
+Hit@1: 1.0000
+No Results: 0.0000
 
-BM25 WITH QUERY EXPANSION
+BM25 + EXPANSION
 
 Query: I need help finding an internship
-Results: ['Engineering Career Services', 'The Career Center', 'CareerSpring', 'FOCUS Scholars']
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Engineering Career Services', 'CareerSpring', 'The Career Center', 'Student Employment', 'FOCUS Scholars']
 
 Query: I can't afford groceries
-Results: ['Orange Room Food Pantry', 'Food Resources for Illini Students', 'Laptop Loaner Program', 'Basic Needs Coordination']
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'University Dining Locations', 'Illini Union', 'University Housing Dining FAQ']
 
 Query: I'm struggling with calculus
-Results: ['Center for Academic Resources in Engineering', 'Tutoring at Illinois', 'Jeffries Center', 'Chemistry Learning Center']
+Expected: ['Center for Academic Resources in Engineering', 'Tutoring at Illinois', 'Jeffries Center']
+Retrieved: ['Tutoring at Illinois', 'Center for Academic Resources in Engineering', 'Jeffries Center', 'Chemistry Learning Center', 'Illinois Promise']
 
 Query: My laptop broke
-Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Illinois MakerLab', 'Office of Student Financial Aid']
 
 Query: I need help paying tuition
-Results: ['Office of Student Financial Aid', 'Illinois Commitment', 'University Bursar', 'Illinois Promise', 'Illinois Abroad']
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise', 'University Bursar']
+Retrieved: ['Office of Student Financial Aid', 'Illinois Commitment', 'University Bursar', 'Illinois Promise', 'Emergency Dean Fund']
 
 Query: I'm feeling overwhelmed and stressed
-Results: ['Counseling Center']
+Expected: ['Counseling Center']
+Retrieved: ['Counseling Center']
 
 Evaluation Results
-Precision@3: 0.7778
+P@3: 0.7778
 MRR@5: 1.0000
-MAP@5: 0.9861
+MAP@5: 0.9444
+Hit@1: 1.0000
+No Results: 0.0000
 
-INDEPENDENT TEST QUERIES
+FINAL SEARCH ENGINE
+
+Query: I need help finding an internship
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Engineering Career Services', 'CareerSpring', 'The Career Center', 'Student Employment']
+
+Query: I can't afford groceries
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'University Dining Locations']
+
+Query: I'm struggling with calculus
+Expected: ['Center for Academic Resources in Engineering', 'Tutoring at Illinois', 'Jeffries Center']
+Retrieved: ['Tutoring at Illinois', 'Center for Academic Resources in Engineering', 'Jeffries Center', 'Chemistry Learning Center']
+
+Query: My laptop broke
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide']
+
+Query: I need help paying tuition
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise', 'University Bursar']
+Retrieved: ['Office of Student Financial Aid', 'Illinois Commitment']
+
+Query: I'm feeling overwhelmed and stressed
+Expected: ['Counseling Center']
+Retrieved: ['Counseling Center']
+
+Evaluation Results
+P@3: 0.7222
+MRR@5: 1.0000
+MAP@5: 0.8611
+Hit@1: 1.0000
+No Results: 0.0000
+
+======================================================================
+PREVIOUS TEST QUERIES
+Number of queries: 8
+======================================================================
 
 BASELINE BM25
 
 Query: Where can I get free meals on campus?
-Results: ['Food Resources for Illini Students', 'Illinois Commitment', 'Illinois Abroad', 'Orange Room Food Pantry', 'Office of Student Financial Aid']
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Quad Day', 'i-card Programs', 'Food Resources for Illini Students', 'Krannert Art Museum', 'University Dining Locations']
 
 Query: I cannot pay my university bill
-Results: ['Laptop Loaner Program', 'University Bursar', 'McKinley Health Center', 'Student Legal Services', 'Counseling Center']
+Expected: ['University Bursar', 'Office of Student Financial Aid']
+Retrieved: ['i-card Programs', 'University Bursar', 'Laptop Loaner Program', 'University WebStore', 'University Dining Locations']
 
 Query: Where can I get feedback on my paper?
-Results: ['Writers Workshop', 'Library Research Consultations', 'Illinois Abroad', 'Office of Student Financial Aid']
+Expected: ['Writers Workshop']
+Retrieved: ['Quad Day', 'i-card Programs', 'Writers Workshop', 'Library Research Consultations', 'University Housing']
 
 Query: I want to get involved in undergraduate research
-Results: ['Office of Undergraduate Research', 'Library Research Consultations', 'First Generation Student Initiatives', 'Media Commons Loanable Technology', 'Laptop Loaner Program']
+Expected: ['Office of Undergraduate Research']
+Retrieved: ['Office of Undergraduate Research', 'Library Research Consultations', 'i-card Programs', 'Move-In Packing Checklist', 'New Resident Housing FAQ']
 
 Query: I need help understanding my rental agreement
-Results: ['Illinois Leadership Center', 'Illinois Promise', 'Laptop Loaner Program']
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['i-card Programs', 'Grainger Library Equipment Checkout', 'Illinois Leadership Center', 'Illinois Promise', 'Laptop Loaner Program']
 
 Query: Where can I borrow a computer?
-Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Quad Day', 'i-card Programs', 'Computer-Based Testing Facility', 'Media Commons Loanable Technology']
 
 Query: I want to study in another country
-Results: ['Illinois Abroad', 'First Generation Student Initiatives', 'Media Commons Loanable Technology', 'Laptop Loaner Program', 'Chemistry Learning Center']
+Expected: ['Illinois Abroad']
+Retrieved: ['i-card Programs', 'University Library Study Space Directory', 'Move-In Packing Checklist', 'Grainger Engineering Library Study Spaces', 'Grainger Library Group Study Rooms']
 
 Query: How can I prepare for a job interview?
-Results: ['Laptop Loaner Program', 'Engineering Career Services', 'The Career Center', 'Center for Academic Resources in Engineering', 'Office of Student Financial Aid']
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['i-card Programs', 'Student Employment', 'Laptop Loaner Program', 'Engineering Career Services', 'The Career Center']
 
 Evaluation Results
-Precision@3: 0.3750
-MRR@5: 0.7500
-MAP@5: 0.6424
+P@3: 0.2083
+MRR@5: 0.4271
+MAP@5: 0.3264
+Hit@1: 0.2500
+No Results: 0.0000
 
-BM25 WITH STOP WORD REMOVAL
+BM25 + STOPWORDS
 
 Query: Where can I get free meals on campus?
-Results: ['Food Resources for Illini Students', 'Illinois Commitment', 'Orange Room Food Pantry', 'Tutoring at Illinois', 'Off Campus Community Living']
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Food Resources for Illini Students', 'Krannert Art Museum', 'University Dining Locations', 'University Housing Dining FAQ', 'Campus Parking']
 
 Query: I cannot pay my university bill
-Results: ['Laptop Loaner Program', 'University Bursar', 'McKinley Health Center', 'Student Legal Services', 'Counseling Center']
+Expected: ['University Bursar', 'Office of Student Financial Aid']
+Retrieved: ['University Bursar', 'Laptop Loaner Program', 'University WebStore', 'University Dining Locations', 'Student Legal Services']
 
 Query: Where can I get feedback on my paper?
-Results: ['Library Research Consultations', 'Writers Workshop']
+Expected: ['Writers Workshop']
+Retrieved: ['Library Research Consultations', 'Writers Workshop', 'University Housing', 'Move-In Packing Checklist']
 
 Query: I want to get involved in undergraduate research
-Results: ['Office of Undergraduate Research', 'Library Research Consultations']
+Expected: ['Office of Undergraduate Research']
+Retrieved: ['Office of Undergraduate Research', 'Library Research Consultations']
 
 Query: I need help understanding my rental agreement
-Results: []
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Grainger Library Equipment Checkout', 'Course Registration Guide', 'Understanding Course Sections', 'Fraternity and Sorority Recruitment']
 
 Query: Where can I borrow a computer?
-Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Computer-Based Testing Facility', 'Media Commons Loanable Technology', 'Grainger Library Equipment Checkout', 'Center for Academic Resources in Engineering']
 
 Query: I want to study in another country
-Results: ['Illinois Abroad']
+Expected: ['Illinois Abroad']
+Retrieved: ['University Library Study Space Directory', 'Grainger Engineering Library Study Spaces', 'Grainger Library Group Study Rooms', 'Illinois Abroad', 'Illinois International']
 
 Query: How can I prepare for a job interview?
-Results: ['The Career Center', 'Engineering Career Services']
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Student Employment', 'The Career Center', 'Engineering Career Services', 'Grainger Library Group Study Rooms']
 
 Evaluation Results
-Precision@3: 0.4167
-MRR@5: 0.7500
-MAP@5: 0.6215
+P@3: 0.3333
+MRR@5: 0.6562
+MAP@5: 0.4757
+Hit@1: 0.5000
+No Results: 0.0000
 
-BM25 WITH QUERY EXPANSION
+BM25 + EXPANSION
 
 Query: Where can I get free meals on campus?
-Results: ['Food Resources for Illini Students', 'Illinois Commitment', 'Orange Room Food Pantry', 'Tutoring at Illinois', 'Off Campus Community Living']
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Food Resources for Illini Students', 'Krannert Art Museum', 'University Dining Locations', 'University Housing Dining FAQ', 'Campus Parking']
 
 Query: I cannot pay my university bill
-Results: ['Laptop Loaner Program', 'University Bursar', 'McKinley Health Center', 'Student Legal Services', 'Counseling Center']
+Expected: ['University Bursar', 'Office of Student Financial Aid']
+Retrieved: ['University Bursar', 'Laptop Loaner Program', 'University WebStore', 'University Dining Locations', 'Student Legal Services']
 
 Query: Where can I get feedback on my paper?
-Results: ['Library Research Consultations', 'Writers Workshop']
+Expected: ['Writers Workshop']
+Retrieved: ['Library Research Consultations', 'Writers Workshop', 'University Housing', 'Move-In Packing Checklist']
 
 Query: I want to get involved in undergraduate research
-Results: ['Office of Undergraduate Research', 'Library Research Consultations']
+Expected: ['Office of Undergraduate Research']
+Retrieved: ['Office of Undergraduate Research', 'Library Research Consultations']
 
 Query: I need help understanding my rental agreement
-Results: []
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Grainger Library Equipment Checkout', 'Course Registration Guide', 'Understanding Course Sections', 'Fraternity and Sorority Recruitment']
 
 Query: Where can I borrow a computer?
-Results: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Grainger Library Equipment Checkout', 'Computer-Based Testing Facility']
 
 Query: I want to study in another country
-Results: ['Illinois Abroad']
+Expected: ['Illinois Abroad']
+Retrieved: ['University Library Study Space Directory', 'Grainger Engineering Library Study Spaces', 'Grainger Library Group Study Rooms', 'Illinois Abroad', 'Illinois International']
 
 Query: How can I prepare for a job interview?
-Results: ['The Career Center', 'Engineering Career Services']
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Student Employment', 'Engineering Career Services', 'The Career Center', 'CareerSpring', 'FOCUS Scholars']
 
 Evaluation Results
-Precision@3: 0.4167
-MRR@5: 0.7500
-MAP@5: 0.6215
+P@3: 0.3333
+MRR@5: 0.6562
+MAP@5: 0.5278
+Hit@1: 0.5000
+No Results: 0.0000
+
+FINAL SEARCH ENGINE
+
+Query: Where can I get free meals on campus?
+Expected: ['Food Resources for Illini Students', 'Orange Room Food Pantry', 'Basic Needs Coordination']
+Retrieved: ['Food Resources for Illini Students', 'Krannert Art Museum', 'University Dining Locations', 'University Housing Dining FAQ', 'Campus Parking']
+
+Query: I cannot pay my university bill
+Expected: ['University Bursar', 'Office of Student Financial Aid']
+Retrieved: ['University Bursar', 'Laptop Loaner Program']
+
+Query: Where can I get feedback on my paper?
+Expected: ['Writers Workshop']
+Retrieved: ['Library Research Consultations', 'Writers Workshop', 'University Housing', 'Move-In Packing Checklist']
+
+Query: I want to get involved in undergraduate research
+Expected: ['Office of Undergraduate Research']
+Retrieved: ['Office of Undergraduate Research', 'Library Research Consultations']
+
+Query: I need help understanding my rental agreement
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Grainger Library Equipment Checkout', 'Course Registration Guide', 'Understanding Course Sections', 'Fraternity and Sorority Recruitment']
+
+Query: Where can I borrow a computer?
+Expected: ['Laptop Loaner Program', 'Media Commons Loanable Technology']
+Retrieved: ['Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Grainger Library Equipment Checkout']
+
+Query: I want to study in another country
+Expected: ['Illinois Abroad']
+Retrieved: ['University Library Study Space Directory', 'Grainger Engineering Library Study Spaces', 'Grainger Library Group Study Rooms', 'Illinois Abroad', 'Illinois International']
+
+Query: How can I prepare for a job interview?
+Expected: ['The Career Center', 'Engineering Career Services', 'CareerSpring']
+Retrieved: ['Student Employment', 'Engineering Career Services', 'The Career Center', 'CareerSpring']
+
+Evaluation Results
+P@3: 0.3333
+MRR@5: 0.6562
+MAP@5: 0.5278
+Hit@1: 0.5000
+No Results: 0.0000
+
+======================================================================
+ADDITIONAL EVALUATION QUERIES
+Number of queries: 20
+======================================================================
+
+BASELINE BM25
+
+Query: My landlord refuses to fix my apartment
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Off Campus Community Living', 'Student Legal Services', 'University Housing Dining FAQ', 'Transfer Credits to Illinois', 'Move-In Packing Checklist']
+
+Query: I want to learn how to manage a team
+Expected: ['Illinois Leadership Center']
+Retrieved: ['Laptop Loaner Program', 'Registration Time Tickets', 'i-card Programs', 'Transfer Credits to Illinois', 'Move-In Packing Checklist']
+
+Query: Where can I find sources for my history essay?
+Expected: ['Library Research Consultations', 'University Library']
+Retrieved: ['Quad Day', 'i-card Programs', 'Writers Workshop', 'Library Research Consultations', 'Champaign Urbana MTD']
+
+Query: I need extra time on tests because of a disability
+Expected: ['Disability Resources and Educational Services']
+Retrieved: ['Disability Resources and Educational Services', 'Laptop Loaner Program', 'Division of Exploratory Studies', 'i-card Programs', 'Registration Time Tickets']
+
+Query: How can I replace my stolen identification card?
+Expected: ['i-card Programs']
+Retrieved: ['i-card Programs', 'Registration Time Tickets', 'Quad Day']
+
+Query: I want to learn more about Indigenous cultures
+Expected: ['Native American House']
+Retrieved: ['i-card Programs', 'Native American House', 'Krannert Art Museum', 'Registration Time Tickets', 'New Resident Housing FAQ']
+
+Query: Where can I borrow a microphone for a video project?
+Expected: ['Media Commons Loanable Technology']
+Retrieved: ['Media Commons Loanable Technology', 'Laptop Loaner Program', 'Grainger Library Group Study Rooms', 'Quad Day', 'Division of Exploratory Studies']
+
+Query: I am interested in changing from biology to engineering
+Expected: ['Grainger Engineering Changing Majors', 'Intercollegiate Transfer and Major Declaration', 'Academic Advising']
+Retrieved: ['Grainger Engineering Changing Majors', 'Center for Academic Resources in Engineering', 'Office of Undergraduate Research', 'i-card Programs', 'Engineering Career Services']
+
+Query: Where can I find information about my visa?
+Expected: ['International Student and Scholar Services']
+Retrieved: ['i-card Programs', 'Quad Day', 'International Student and Scholar Services', 'Champaign Urbana MTD', 'Illinois Athletics']
+
+Query: How do I find out what prerequisites a course has?
+Expected: ['Course Explorer']
+Retrieved: ['Course Explorer', 'i-card Programs', 'Proficiency Examinations', 'Grade Disparity Between Sections at UIUC', 'Registration Time Tickets']
+
+Query: Where can I find support as a military veteran?
+Expected: ['Chez Veterans Center']
+Retrieved: ['Chez Veterans Center', 'Quad Day', 'i-card Programs', 'Laptop Loaner Program', 'Division of Exploratory Studies']
+
+Query: I need somewhere to work on a group presentation
+Expected: ['Grainger Library Group Study Rooms', 'University Library Study Space Directory']
+Retrieved: ['Laptop Loaner Program', 'Student Employment', 'Grainger Library Group Study Rooms', 'i-card Programs', 'Division of Exploratory Studies']
+
+Query: My family cannot afford my college expenses
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise']
+Retrieved: ['Laptop Loaner Program', 'Parent and Family Programs', 'Illinois Promise', 'Emergency Dean Fund', 'Illinois Abroad']
+
+Query: I want to practice swimming between classes
+Expected: ['Campus Recreation']
+Retrieved: ['i-card Programs', 'Illini Union', 'University Library Study Space Directory', 'Transfer Credits to Illinois', 'Grade Disparity Between Sections at UIUC']
+
+Query: Where can I find information about campus parking permits?
+Expected: ['Campus Parking']
+Retrieved: ['Campus Parking', 'i-card Programs', 'Quad Day', 'University Housing Move-In', 'Champaign Urbana MTD']
+
+Query: I want to volunteer with other students
+Expected: ['Student Engagement', 'OneIllinois']
+Retrieved: ['Belonging at Illinois', 'i-card Programs', 'Illinois Promise', 'Quad Day', 'Laptop Loaner Program']
+
+Query: Where can I learn about student rights and responsibilities?
+Expected: ['University Student Code']
+Retrieved: ['Quad Day', 'i-card Programs', 'University Student Code', 'Student Legal Services', 'Illinois Student Health Insurance']
+
+Query: I want to download Microsoft Excel on my laptop
+Expected: ['University WebStore']
+Retrieved: ['University WebStore', 'Laptop Loaner Program', 'i-card Programs', 'Media Commons Loanable Technology', 'Office of Student Financial Aid']
+
+Query: Where can I find affordable materials for my courses?
+Expected: ['Course Affordability Resources']
+Retrieved: ['Course Affordability Resources', 'Quad Day', 'i-card Programs', 'Library Research Consultations', 'Center for Academic Resources in Engineering']
+
+Query: I need to talk to someone about feeling homesick
+Expected: ['Counseling Center', 'Belonging at Illinois']
+Retrieved: ['Laptop Loaner Program', 'i-card Programs', 'Krannert Art Museum', 'Transfer Credits to Illinois', 'Registration Time Tickets']
+
+Evaluation Results
+P@3: 0.2667
+MRR@5: 0.6042
+MAP@5: 0.5451
+Hit@1: 0.5000
+No Results: 0.0000
+
+BM25 + STOPWORDS
+
+Query: My landlord refuses to fix my apartment
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Off Campus Community Living', 'Student Legal Services', 'University Housing Dining FAQ']
+
+Query: I want to learn how to manage a team
+Expected: ['Illinois Leadership Center']
+Retrieved: []
+
+Query: Where can I find sources for my history essay?
+Expected: ['Library Research Consultations', 'University Library']
+Retrieved: ['Library Research Consultations', 'Writers Workshop', 'Champaign Urbana MTD']
+
+Query: I need extra time on tests because of a disability
+Expected: ['Disability Resources and Educational Services']
+Retrieved: ['Disability Resources and Educational Services', 'Registration Time Tickets', 'Champaign Urbana MTD', 'Student Employment']
+
+Query: How can I replace my stolen identification card?
+Expected: ['i-card Programs']
+Retrieved: ['i-card Programs']
+
+Query: I want to learn more about Indigenous cultures
+Expected: ['Native American House']
+Retrieved: ['Native American House']
+
+Query: Where can I borrow a microphone for a video project?
+Expected: ['Media Commons Loanable Technology']
+Retrieved: ['Media Commons Loanable Technology', 'Grainger Library Group Study Rooms', 'Grainger Library Equipment Checkout', 'University Library Visitor and Technology Guide']
+
+Query: I am interested in changing from biology to engineering
+Expected: ['Grainger Engineering Changing Majors', 'Intercollegiate Transfer and Major Declaration', 'Academic Advising']
+Retrieved: ['Grainger Engineering Changing Majors', 'Engineering Career Services', 'Center for Academic Resources in Engineering', 'Office of Undergraduate Research', 'Grainger Engineering Library Study Spaces']
+
+Query: Where can I find information about my visa?
+Expected: ['International Student and Scholar Services']
+Retrieved: ['International Student and Scholar Services', 'Champaign Urbana MTD', 'Illinois Athletics', 'Illinois Commencement', 'Campus Bike Center']
+
+Query: How do I find out what prerequisites a course has?
+Expected: ['Course Explorer']
+Retrieved: ['Course Explorer', 'Course Affordability Resources', 'Understanding Course Sections', 'Champaign Urbana MTD', 'Proficiency Examinations']
+
+Query: Where can I find support as a military veteran?
+Expected: ['Chez Veterans Center']
+Retrieved: ['Chez Veterans Center', 'Champaign Urbana MTD', "Women's Resources Center", 'Chemistry Learning Center', 'Illinois Promise']
+
+Query: I need somewhere to work on a group presentation
+Expected: ['Grainger Library Group Study Rooms', 'University Library Study Space Directory']
+Retrieved: ['Student Employment', 'Grainger Library Group Study Rooms']
+
+Query: My family cannot afford my college expenses
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise']
+Retrieved: ['Laptop Loaner Program', 'Parent and Family Programs', 'Illinois Promise', 'Emergency Dean Fund', 'Illinois Abroad']
+
+Query: I want to practice swimming between classes
+Expected: ['Campus Recreation']
+Retrieved: ['Illini Union', 'University Library Study Space Directory', 'Grade Disparity Between Sections at UIUC', 'Campus Recreation', 'Intercollegiate Transfer and Major Declaration']
+
+Query: Where can I find information about campus parking permits?
+Expected: ['Campus Parking']
+Retrieved: ['Campus Parking', 'University Housing Move-In', 'Champaign Urbana MTD', 'Krannert Art Museum', 'Student Employment']
+
+Query: I want to volunteer with other students
+Expected: ['Student Engagement', 'OneIllinois']
+Retrieved: ['Welcome Week', 'Student Legal Services', 'Chemistry Learning Center', 'Illinois Leadership Center', 'Illinois Promise']
+
+Query: Where can I learn about student rights and responsibilities?
+Expected: ['University Student Code']
+Retrieved: ['University Student Code', 'Student Legal Services', 'Student Engagement', 'New Student Programs', 'Student Employment']
+
+Query: I want to download Microsoft Excel on my laptop
+Expected: ['University WebStore']
+Retrieved: ['University WebStore', 'Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Office of Student Financial Aid']
+
+Query: Where can I find affordable materials for my courses?
+Expected: ['Course Affordability Resources']
+Retrieved: ['Course Affordability Resources', 'Library Research Consultations', 'Center for Academic Resources in Engineering', 'Course Registration Guide', 'Champaign Urbana MTD']
+
+Query: I need to talk to someone about feeling homesick
+Expected: ['Counseling Center', 'Belonging at Illinois']
+Retrieved: ['Counseling Center']
+
+Evaluation Results
+P@3: 0.3000
+MRR@5: 0.8042
+MAP@5: 0.6972
+Hit@1: 0.7500
+No Results: 1.0000
+
+BM25 + EXPANSION
+
+Query: My landlord refuses to fix my apartment
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Off Campus Community Living', 'Student Legal Services', 'University Housing Dining FAQ', 'Early Arrival Housing', 'University Housing']
+
+Query: I want to learn how to manage a team
+Expected: ['Illinois Leadership Center']
+Retrieved: []
+
+Query: Where can I find sources for my history essay?
+Expected: ['Library Research Consultations', 'University Library']
+Retrieved: ['Writers Workshop', 'Library Research Consultations', 'Champaign Urbana MTD', 'University Housing', 'Move-In Packing Checklist']
+
+Query: I need extra time on tests because of a disability
+Expected: ['Disability Resources and Educational Services']
+Retrieved: ['Disability Resources and Educational Services', 'Registration Time Tickets', 'Champaign Urbana MTD', 'Student Employment']
+
+Query: How can I replace my stolen identification card?
+Expected: ['i-card Programs']
+Retrieved: ['i-card Programs']
+
+Query: I want to learn more about Indigenous cultures
+Expected: ['Native American House']
+Retrieved: ['Native American House', 'Bruce D. Nesbitt African American Cultural Center', 'Asian American Cultural Center']
+
+Query: Where can I borrow a microphone for a video project?
+Expected: ['Media Commons Loanable Technology']
+Retrieved: ['Media Commons Loanable Technology', 'Grainger Library Group Study Rooms', 'Grainger Library Equipment Checkout', 'University Library Visitor and Technology Guide']
+
+Query: I am interested in changing from biology to engineering
+Expected: ['Grainger Engineering Changing Majors', 'Intercollegiate Transfer and Major Declaration', 'Academic Advising']
+Retrieved: ['Grainger Engineering Changing Majors', 'Engineering Career Services', 'Center for Academic Resources in Engineering', 'Office of Undergraduate Research', 'Grainger Engineering Library Study Spaces']
+
+Query: Where can I find information about my visa?
+Expected: ['International Student and Scholar Services']
+Retrieved: ['International Student and Scholar Services', 'Champaign Urbana MTD', 'Illinois Athletics', 'Illinois Commencement', 'Campus Bike Center']
+
+Query: How do I find out what prerequisites a course has?
+Expected: ['Course Explorer']
+Retrieved: ['Course Explorer', 'Course Affordability Resources', 'Understanding Course Sections', 'Champaign Urbana MTD', 'Proficiency Examinations']
+
+Query: Where can I find support as a military veteran?
+Expected: ['Chez Veterans Center']
+Retrieved: ['Chez Veterans Center', 'Champaign Urbana MTD', "Women's Resources Center", 'Chemistry Learning Center', 'Illinois Promise']
+
+Query: I need somewhere to work on a group presentation
+Expected: ['Grainger Library Group Study Rooms', 'University Library Study Space Directory']
+Retrieved: ['Student Employment', 'Grainger Library Group Study Rooms']
+
+Query: My family cannot afford my college expenses
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise']
+Retrieved: ['Laptop Loaner Program', 'Parent and Family Programs', 'Illinois Promise', 'Emergency Dean Fund', 'Illinois Abroad']
+
+Query: I want to practice swimming between classes
+Expected: ['Campus Recreation']
+Retrieved: ['Illini Union', 'University Library Study Space Directory', 'Grade Disparity Between Sections at UIUC', 'Campus Recreation', 'Intercollegiate Transfer and Major Declaration']
+
+Query: Where can I find information about campus parking permits?
+Expected: ['Campus Parking']
+Retrieved: ['Campus Parking', 'Champaign Urbana MTD', 'University Housing Move-In', 'University Housing Hallmarks', 'La Casa Cultural Latina']
+
+Query: I want to volunteer with other students
+Expected: ['Student Engagement', 'OneIllinois']
+Retrieved: ['Welcome Week', 'Student Legal Services', 'Chemistry Learning Center', 'Illinois Leadership Center', 'Illinois Promise']
+
+Query: Where can I learn about student rights and responsibilities?
+Expected: ['University Student Code']
+Retrieved: ['University Student Code', 'Student Legal Services', 'Student Engagement', 'New Student Programs', 'Student Employment']
+
+Query: I want to download Microsoft Excel on my laptop
+Expected: ['University WebStore']
+Retrieved: ['University WebStore', 'Laptop Loaner Program', 'Media Commons Loanable Technology', 'University Library Visitor and Technology Guide', 'Office of Student Financial Aid']
+
+Query: Where can I find affordable materials for my courses?
+Expected: ['Course Affordability Resources']
+Retrieved: ['Course Affordability Resources', 'Library Research Consultations', 'Center for Academic Resources in Engineering', 'Course Registration Guide', 'Champaign Urbana MTD']
+
+Query: I need to talk to someone about feeling homesick
+Expected: ['Counseling Center', 'Belonging at Illinois']
+Retrieved: ['Counseling Center', 'Belonging at Illinois', 'Finding Community at Illinois', 'Bruce D. Nesbitt African American Cultural Center', 'Diversity and Social Justice Education']
+
+Evaluation Results
+P@3: 0.3167
+MRR@5: 0.7792
+MAP@5: 0.7097
+Hit@1: 0.7000
+No Results: 1.0000
+
+FINAL SEARCH ENGINE
+
+Query: My landlord refuses to fix my apartment
+Expected: ['Off Campus Community Living', 'Student Legal Services']
+Retrieved: ['Off Campus Community Living', 'Student Legal Services']
+
+Query: I want to learn how to manage a team
+Expected: ['Illinois Leadership Center']
+Retrieved: []
+
+Query: Where can I find sources for my history essay?
+Expected: ['Library Research Consultations', 'University Library']
+Retrieved: ['Writers Workshop', 'Library Research Consultations']
+
+Query: I need extra time on tests because of a disability
+Expected: ['Disability Resources and Educational Services']
+Retrieved: ['Disability Resources and Educational Services', 'Registration Time Tickets']
+
+Query: How can I replace my stolen identification card?
+Expected: ['i-card Programs']
+Retrieved: ['i-card Programs']
+
+Query: I want to learn more about Indigenous cultures
+Expected: ['Native American House']
+Retrieved: ['Native American House']
+
+Query: Where can I borrow a microphone for a video project?
+Expected: ['Media Commons Loanable Technology']
+Retrieved: ['Media Commons Loanable Technology', 'Grainger Library Group Study Rooms', 'Grainger Library Equipment Checkout', 'University Library Visitor and Technology Guide']
+
+Query: I am interested in changing from biology to engineering
+Expected: ['Grainger Engineering Changing Majors', 'Intercollegiate Transfer and Major Declaration', 'Academic Advising']
+Retrieved: ['Grainger Engineering Changing Majors', 'Engineering Career Services', 'Center for Academic Resources in Engineering', 'Office of Undergraduate Research', 'Grainger Engineering Library Study Spaces']
+
+Query: Where can I find information about my visa?
+Expected: ['International Student and Scholar Services']
+Retrieved: ['International Student and Scholar Services', 'Champaign Urbana MTD']
+
+Query: How do I find out what prerequisites a course has?
+Expected: ['Course Explorer']
+Retrieved: ['Course Explorer', 'Course Affordability Resources']
+
+Query: Where can I find support as a military veteran?
+Expected: ['Chez Veterans Center']
+Retrieved: ['Chez Veterans Center']
+
+Query: I need somewhere to work on a group presentation
+Expected: ['Grainger Library Group Study Rooms', 'University Library Study Space Directory']
+Retrieved: ['Student Employment', 'Grainger Library Group Study Rooms']
+
+Query: My family cannot afford my college expenses
+Expected: ['Office of Student Financial Aid', 'Illinois Commitment', 'Illinois Promise']
+Retrieved: ['Laptop Loaner Program', 'Parent and Family Programs', 'Illinois Promise', 'Emergency Dean Fund', 'Illinois Abroad']
+
+Query: I want to practice swimming between classes
+Expected: ['Campus Recreation']
+Retrieved: ['Illini Union', 'University Library Study Space Directory', 'Grade Disparity Between Sections at UIUC', 'Campus Recreation', 'Intercollegiate Transfer and Major Declaration']
+
+Query: Where can I find information about campus parking permits?
+Expected: ['Campus Parking']
+Retrieved: ['Campus Parking']
+
+Query: I want to volunteer with other students
+Expected: ['Student Engagement', 'OneIllinois']
+Retrieved: ['Welcome Week', 'Student Legal Services', 'Chemistry Learning Center', 'Illinois Leadership Center', 'Illinois Promise']
+
+Query: Where can I learn about student rights and responsibilities?
+Expected: ['University Student Code']
+Retrieved: ['University Student Code', 'Student Legal Services']
+
+Query: I want to download Microsoft Excel on my laptop
+Expected: ['University WebStore']
+Retrieved: ['University WebStore', 'Laptop Loaner Program']
+
+Query: Where can I find affordable materials for my courses?
+Expected: ['Course Affordability Resources']
+Retrieved: ['Course Affordability Resources', 'Library Research Consultations']
+
+Query: I need to talk to someone about feeling homesick
+Expected: ['Counseling Center', 'Belonging at Illinois']
+Retrieved: ['Counseling Center', 'Belonging at Illinois', 'Finding Community at Illinois', 'Bruce D. Nesbitt African American Cultural Center', 'Diversity and Social Justice Education']
+
+Evaluation Results
+P@3: 0.3167
+MRR@5: 0.7792
+MAP@5: 0.7097
+Hit@1: 0.7000
+No Results: 1.0000
+
+======================================================================
+FINAL EVALUATION SUMMARY
+======================================================================
+
+Development Queries
+Method                         P@3    MRR@5    MAP@5    Hit@1
+-------------------------------------------------------------
+Baseline BM25               0.4444   0.5833   0.4787   0.3333
+BM25 + Stopwords            0.7222   1.0000   0.8750   1.0000
+BM25 + Expansion            0.7778   1.0000   0.9444   1.0000
+Final Search Engine         0.7222   1.0000   0.8611   1.0000
+
+Previous Test Queries
+Method                         P@3    MRR@5    MAP@5    Hit@1
+-------------------------------------------------------------
+Baseline BM25               0.2083   0.4271   0.3264   0.2500
+BM25 + Stopwords            0.3333   0.6562   0.4757   0.5000
+BM25 + Expansion            0.3333   0.6562   0.5278   0.5000
+Final Search Engine         0.3333   0.6562   0.5278   0.5000
+
+Additional Evaluation Queries
+Method                         P@3    MRR@5    MAP@5    Hit@1
+-------------------------------------------------------------
+Baseline BM25               0.2667   0.6042   0.5451   0.5000
+BM25 + Stopwords            0.3000   0.8042   0.6972   0.7500
+BM25 + Expansion            0.3167   0.7792   0.7097   0.7000
+Final Search Engine         0.3167   0.7792   0.7097   0.7000
