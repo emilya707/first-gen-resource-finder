@@ -260,3 +260,9 @@ CS 410: Text Information Systems
 This is an independent student project and is not an official University of Illinois website.
 
 The application is intended to help students discover resources rather than provide personalized academic, financial, medical, or legal advice. Students should consult the linked university offices for official information, policies, and eligibility requirements.
+
+## Tutorial Presentation
+
+Watch the video demonstration of the First Gen Resource Finder, including its features, technical implementation, and evaluation results.
+
+[Watch the Tutorial on Illinois Media Space](https://mediaspace.illinois.edu/media/t/1_eqr95hn1)
